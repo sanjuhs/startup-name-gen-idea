@@ -1,0 +1,11 @@
+
+Hi we are use nextjs with the app router, tailwind css, shadcn ui, for our website.
+
+I want you to use shadcn ui to create the components for our website.
+Make sure to use the tailwind css classes for the styling.
+Also the public folder is located at /public/ and contains the images and other static assets.
+Dont overwrite the files that you have no intention of changing.
+Install pther shadcn UI compoennets as and when you feel necessary.
+
+the current syntax for installing new components is 
+npx shadcn@latest add <component-name>
